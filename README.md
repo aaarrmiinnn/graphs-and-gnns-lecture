@@ -27,7 +27,7 @@ jupyter notebook graphs_and_gnns_cmu.ipynb
 
 - Run cells in order from the top (`Shift+Enter` runs the current cell and advances). Later cells depend on imports and variables defined earlier, so use **Kernel → Restart & Run All** if you want a clean end-to-end run.
 - The notebook loads figures from the `img/` directory using relative paths, so launch Jupyter from the repository root (or open the notebook from within it) so the images render correctly.
-- Dependencies are lightweight: NumPy, SciPy, Matplotlib, and NetworkX — no GPU or deep learning framework is required.
+- Dependencies are lightweight: NumPy, SciPy, Matplotlib, and NetworkX. No GPU or deep learning framework is required.
 
 ## Repository layout
 
