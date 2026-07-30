@@ -1,0 +1,11 @@
+name: graphs-and-gnns
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - scipy
+  - matplotlib
+  - networkx
+  - jupyter
+  - ipykernel
